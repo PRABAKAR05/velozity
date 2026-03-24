@@ -1,4 +1,4 @@
-import React, { useRef, useCallback, useMemo } from 'react';
+import React, { useRef, useMemo } from 'react';
 import type { Task, CollabUser } from '../../types';
 import { USERS } from '../../data/seedGenerator';
 import Avatar from '../ui/Avatar';
